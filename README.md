@@ -198,6 +198,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [ai-dev-jobs-search](./plugins/ai-dev-jobs-search)
 - [nhs-mcp-search](./plugins/nhs-mcp-search)
 - [session-tax](./plugins/session-tax)
+- [CarsXE](https://github.com/carsxe/carsxe-claude-plugin) — Claude Code plugin for CarsXE vehicle data: VIN decoding, license plate lookup, vehicle history, lien and theft checks, recalls, market value, specs, and VIN/plate OCR. Requires a CarsXE API key. Hosted MCP: https://mcp.carsxe.com/mcp?source=awesome_claude_code_plugins
 
 ### Audio & Media
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
